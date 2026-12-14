@@ -1,0 +1,3 @@
+# My mental model of Claude Code...
+
+High-level conceptual overview of how Claude Code functions as a developer agent tool.

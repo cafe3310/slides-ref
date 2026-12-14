@@ -1,0 +1,410 @@
+{
+  "video_id": "QbLf2zb3oPc",
+  "title": "Lesson 10: A closer look at Diligence | AI Fluency: Framework & Foundations Course",
+  "channel": "Anthropic",
+  "source_url": "https://youtu.be/QbLf2zb3oPc",
+  "video_file": "reference-video/raw/QbLf2zb3oPc - Lesson 10： A closer look at Diligence ｜ AI Fluency： Framework & Foundations Cour.mp4",
+  "video_resolution": [
+    1920,
+    1080
+  ],
+  "duration_sec": 411.13,
+  "crop": [
+    0,
+    0,
+    1920,
+    1080
+  ],
+  "ignore_rects": [
+    [
+      1360,
+      0,
+      560,
+      1080
+    ]
+  ],
+  "total_slides": 16,
+  "total_images": 34,
+  "frames": [
+    {
+      "timestamp": 2.0,
+      "slide_num": 1,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "01_t00m02s.png",
+      "changed_ratio_prev": 1.0,
+      "flatness": 0.9543,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 4.0,
+      "slide_num": 2,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "02_t00m04s.png",
+      "changed_ratio_prev": 0.0766,
+      "flatness": 0.9258,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 8.0,
+      "slide_num": 3,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "03_t00m08s.png",
+      "changed_ratio_prev": 0.0703,
+      "flatness": 0.9489,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 39.5,
+      "slide_num": 4,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "04_t00m40s.png",
+      "changed_ratio_prev": 0.9834,
+      "flatness": 0.8684,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 42.0,
+      "slide_num": 5,
+      "step_idx": 0,
+      "step_count": 4,
+      "filename": "05a_t00m42s.png",
+      "changed_ratio_prev": 0.0346,
+      "flatness": 0.8984,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 54.0,
+      "slide_num": 5,
+      "step_idx": 1,
+      "step_count": 4,
+      "filename": "05b_t00m54s.png",
+      "changed_ratio_prev": 0.0174,
+      "flatness": 0.898,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 62.5,
+      "slide_num": 5,
+      "step_idx": 2,
+      "step_count": 4,
+      "filename": "05c_t01m02s.png",
+      "changed_ratio_prev": 0.0194,
+      "flatness": 0.8993,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 114.0,
+      "slide_num": 5,
+      "step_idx": 3,
+      "step_count": 4,
+      "filename": "05d_t01m54s.png",
+      "changed_ratio_prev": 0.0193,
+      "flatness": 0.9026,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 122.5,
+      "slide_num": 6,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "06_t02m02s.png",
+      "changed_ratio_prev": 0.0942,
+      "flatness": 0.8235,
+      "layout_name": "default",
+      "revisit_timestamps": [
+        131.5
+      ]
+    },
+    {
+      "timestamp": 124.5,
+      "slide_num": 7,
+      "step_idx": 0,
+      "step_count": 3,
+      "filename": "07a_t02m04s.png",
+      "changed_ratio_prev": 0.0269,
+      "flatness": 0.8474,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 126.5,
+      "slide_num": 7,
+      "step_idx": 1,
+      "step_count": 3,
+      "filename": "07b_t02m06s.png",
+      "changed_ratio_prev": 0.0139,
+      "flatness": 0.8511,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 128.5,
+      "slide_num": 7,
+      "step_idx": 2,
+      "step_count": 3,
+      "filename": "07c_t02m08s.png",
+      "changed_ratio_prev": 0.0197,
+      "flatness": 0.8469,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 187.5,
+      "slide_num": 8,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "08_t03m08s.png",
+      "changed_ratio_prev": 0.1051,
+      "flatness": 0.835,
+      "layout_name": "default",
+      "revisit_timestamps": [
+        211.5
+      ]
+    },
+    {
+      "timestamp": 202.0,
+      "slide_num": 9,
+      "step_idx": 0,
+      "step_count": 3,
+      "filename": "09a_t03m22s.png",
+      "changed_ratio_prev": 0.0243,
+      "flatness": 0.8645,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 205.5,
+      "slide_num": 9,
+      "step_idx": 1,
+      "step_count": 3,
+      "filename": "09b_t03m26s.png",
+      "changed_ratio_prev": 0.015,
+      "flatness": 0.8631,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 208.0,
+      "slide_num": 9,
+      "step_idx": 2,
+      "step_count": 3,
+      "filename": "09c_t03m28s.png",
+      "changed_ratio_prev": 0.0178,
+      "flatness": 0.8632,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 258.5,
+      "slide_num": 10,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "10_t04m18s.png",
+      "changed_ratio_prev": 0.0955,
+      "flatness": 0.8037,
+      "layout_name": "default",
+      "revisit_timestamps": [
+        282.5
+      ]
+    },
+    {
+      "timestamp": 271.0,
+      "slide_num": 11,
+      "step_idx": 0,
+      "step_count": 5,
+      "filename": "11a_t04m31s.png",
+      "changed_ratio_prev": 0.0231,
+      "flatness": 0.8527,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 273.0,
+      "slide_num": 11,
+      "step_idx": 1,
+      "step_count": 5,
+      "filename": "11b_t04m33s.png",
+      "changed_ratio_prev": 0.0087,
+      "flatness": 0.8575,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 274.5,
+      "slide_num": 11,
+      "step_idx": 2,
+      "step_count": 5,
+      "filename": "11c_t04m34s.png",
+      "changed_ratio_prev": 0.0088,
+      "flatness": 0.8545,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 275.5,
+      "slide_num": 11,
+      "step_idx": 3,
+      "step_count": 5,
+      "filename": "11d_t04m36s.png",
+      "changed_ratio_prev": 0.0111,
+      "flatness": 0.8572,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 277.5,
+      "slide_num": 11,
+      "step_idx": 4,
+      "step_count": 5,
+      "filename": "11e_t04m38s.png",
+      "changed_ratio_prev": 0.0096,
+      "flatness": 0.858,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 314.5,
+      "slide_num": 12,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "12_t05m14s.png",
+      "changed_ratio_prev": 0.107,
+      "flatness": 0.8118,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 325.5,
+      "slide_num": 13,
+      "step_idx": 0,
+      "step_count": 5,
+      "filename": "13a_t05m26s.png",
+      "changed_ratio_prev": 0.0422,
+      "flatness": 0.8796,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 334.0,
+      "slide_num": 13,
+      "step_idx": 1,
+      "step_count": 5,
+      "filename": "13b_t05m34s.png",
+      "changed_ratio_prev": 0.0126,
+      "flatness": 0.8753,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 336.5,
+      "slide_num": 13,
+      "step_idx": 2,
+      "step_count": 5,
+      "filename": "13c_t05m36s.png",
+      "changed_ratio_prev": 0.0193,
+      "flatness": 0.8632,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 339.5,
+      "slide_num": 13,
+      "step_idx": 3,
+      "step_count": 5,
+      "filename": "13d_t05m40s.png",
+      "changed_ratio_prev": 0.0223,
+      "flatness": 0.8754,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 347.0,
+      "slide_num": 13,
+      "step_idx": 4,
+      "step_count": 5,
+      "filename": "13e_t05m47s.png",
+      "changed_ratio_prev": 0.0214,
+      "flatness": 0.8803,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 351.5,
+      "slide_num": 14,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "14_t05m52s.png",
+      "changed_ratio_prev": 0.3236,
+      "flatness": 0.7661,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 363.0,
+      "slide_num": 15,
+      "step_idx": 0,
+      "step_count": 4,
+      "filename": "15a_t06m03s.png",
+      "changed_ratio_prev": 0.0709,
+      "flatness": 0.8135,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 370.5,
+      "slide_num": 15,
+      "step_idx": 1,
+      "step_count": 4,
+      "filename": "15b_t06m10s.png",
+      "changed_ratio_prev": 0.0396,
+      "flatness": 0.8212,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 392.0,
+      "slide_num": 15,
+      "step_idx": 2,
+      "step_count": 4,
+      "filename": "15c_t06m32s.png",
+      "changed_ratio_prev": 0.0365,
+      "flatness": 0.8127,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 397.5,
+      "slide_num": 15,
+      "step_idx": 3,
+      "step_count": 4,
+      "filename": "15d_t06m38s.png",
+      "changed_ratio_prev": 0.0357,
+      "flatness": 0.8148,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 402.0,
+      "slide_num": 16,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "16_t06m42s.png",
+      "changed_ratio_prev": 0.987,
+      "flatness": 0.9126,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    }
+  ]
+}

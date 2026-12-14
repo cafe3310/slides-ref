@@ -1,0 +1,210 @@
+{
+  "video_id": "XSZP9GhhuAc",
+  "title": "Prompting for Agents | Code w/ Claude",
+  "channel": "Anthropic",
+  "source_url": "https://youtu.be/XSZP9GhhuAc",
+  "video_file": "reference-video/raw/XSZP9GhhuAc - Prompting for Agents ｜ Code w⧸ Claude.mp4",
+  "video_resolution": [
+    1920,
+    1080
+  ],
+  "duration_sec": 1766.95,
+  "crop": [
+    0,
+    0,
+    1920,
+    1080
+  ],
+  "ignore_rects": [],
+  "total_slides": 17,
+  "total_images": 17,
+  "frames": [
+    {
+      "timestamp": 4.0,
+      "slide_num": 1,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "01_t00m04s.png",
+      "changed_ratio_prev": 1.0,
+      "flatness": 0.8841,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 50.0,
+      "slide_num": 2,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "02_t00m50s.png",
+      "changed_ratio_prev": 0.9828,
+      "flatness": 0.7971,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 65.0,
+      "slide_num": 3,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "03_t01m05s.png",
+      "changed_ratio_prev": 0.7129,
+      "flatness": 0.7605,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 84.0,
+      "changed_ratio_prev": 0.95,
+      "flatness": 0.97,
+      "layout_name": "default",
+      "revisit_timestamps": [],
+      "slide_num": 4,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "04_t01m24s.png"
+    },
+    {
+      "timestamp": 93.0,
+      "slide_num": 5,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "05_t01m33s.png",
+      "changed_ratio_prev": 0.7631,
+      "flatness": 0.8781,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 132.0,
+      "slide_num": 6,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "06_t02m12s.png",
+      "changed_ratio_prev": 0.2789,
+      "flatness": 0.9058,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 158.0,
+      "slide_num": 7,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "07_t02m38s.png",
+      "changed_ratio_prev": 0.4264,
+      "flatness": 0.8365,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 259.0,
+      "slide_num": 8,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "08_t04m19s.png",
+      "changed_ratio_prev": 0.3356,
+      "flatness": 0.7682,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 412.0,
+      "slide_num": 9,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "09_t06m52s.png",
+      "changed_ratio_prev": 0.5837,
+      "flatness": 0.8949,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 956.0,
+      "slide_num": 10,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "10_t15m56s.png",
+      "changed_ratio_prev": 0.185,
+      "flatness": 0.779,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 1010.0,
+      "changed_ratio_prev": 0.95,
+      "flatness": 0.86,
+      "layout_name": "default",
+      "revisit_timestamps": [],
+      "slide_num": 11,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "11_t16m50s.png"
+    },
+    {
+      "timestamp": 1045.0,
+      "slide_num": 12,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "12_t17m25s.png",
+      "changed_ratio_prev": 0.9821,
+      "flatness": 0.8914,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 1218.0,
+      "changed_ratio_prev": 0.95,
+      "flatness": 0.96,
+      "layout_name": "default",
+      "revisit_timestamps": [],
+      "slide_num": 13,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "13_t20m18s.png"
+    },
+    {
+      "timestamp": 1263.0,
+      "slide_num": 14,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "14_t21m03s.png",
+      "changed_ratio_prev": 0.9842,
+      "flatness": 0.786,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 1429.0,
+      "slide_num": 15,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "15_t23m49s.png",
+      "changed_ratio_prev": 0.5474,
+      "flatness": 0.7448,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    },
+    {
+      "timestamp": 1570.0,
+      "changed_ratio_prev": 0.95,
+      "flatness": 0.98,
+      "layout_name": "default",
+      "revisit_timestamps": [],
+      "slide_num": 16,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "16_t26m10s.png"
+    },
+    {
+      "timestamp": 1765.0,
+      "slide_num": 17,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "17_t29m25s.png",
+      "changed_ratio_prev": 0.9978,
+      "flatness": 0.9779,
+      "layout_name": "default",
+      "revisit_timestamps": []
+    }
+  ]
+}

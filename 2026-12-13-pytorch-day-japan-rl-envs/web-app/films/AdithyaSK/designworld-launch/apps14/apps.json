@@ -1,0 +1,198 @@
+[
+ {
+  "skin": "figma",
+  "run": "rl-mix6-u60-core30-mock6",
+  "reward": 0.6878,
+  "turns": 169,
+  "seconds": 926.8,
+  "auto": false,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 12
+ },
+ {
+  "skin": "canva",
+  "run": "rl-mix6-u60-core30-mock6",
+  "reward": 0.7222,
+  "turns": 174,
+  "seconds": 949.0,
+  "auto": false,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 12
+ },
+ {
+  "skin": "powerpoint",
+  "run": "rl-mix6-u60-core30-mock6",
+  "reward": 0.7097,
+  "turns": 186,
+  "seconds": 1078.1,
+  "auto": false,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 12
+ },
+ {
+  "skin": "slides",
+  "run": "rl-mix6-u60-core30-mock6",
+  "reward": 0.5176,
+  "turns": 99,
+  "seconds": 1805.9,
+  "auto": true,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 7
+ },
+ {
+  "skin": "photoshop",
+  "run": "rl-mix6-u60-core30-mock6",
+  "reward": 0.6244,
+  "turns": 127,
+  "seconds": 1824.4,
+  "auto": true,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 10
+ },
+ {
+  "skin": "inkscape",
+  "run": "rl-mix6-u60-core30-mock6",
+  "reward": 0.4519,
+  "turns": 100,
+  "seconds": 1807.2,
+  "auto": true,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 8
+ },
+ {
+  "skin": "impress",
+  "run": "rl-mix6-u60-core30-real8",
+  "reward": 0.8133,
+  "turns": 224,
+  "seconds": 1557.7,
+  "auto": false,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 12
+ },
+ {
+  "skin": "draw",
+  "run": "rl-mix6-u60-core30-real8",
+  "reward": 0.725,
+  "turns": 247,
+  "seconds": 1643.8,
+  "auto": false,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 11
+ },
+ {
+  "skin": "penpot",
+  "run": "rl-mix6-u60-core30-real8",
+  "reward": 0.3746,
+  "turns": 108,
+  "seconds": 1838.8,
+  "auto": true,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 8
+ },
+ {
+  "skin": "drawio",
+  "run": "rl-mix6-u60-core30-real8",
+  "reward": 0.5521,
+  "turns": 102,
+  "seconds": 1843.2,
+  "auto": true,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 9
+ },
+ {
+  "skin": "onlyoffice",
+  "run": "rl-mix6-u60-core30-real8",
+  "reward": 0.4003,
+  "turns": 85,
+  "seconds": 1816.7,
+  "auto": true,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 7
+ },
+ {
+  "skin": "inkscape-desktop",
+  "run": "rl-mix6-u60-core30-real8",
+  "reward": 0.3294,
+  "turns": 85,
+  "seconds": 1818.9,
+  "auto": true,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 8
+ },
+ {
+  "skin": "photocraft",
+  "run": "rl-mix6-u60-core30-real8",
+  "reward": 0.3187,
+  "turns": 86,
+  "seconds": 1810.5,
+  "auto": true,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 8
+ },
+ {
+  "skin": "scribus",
+  "run": "rl-mix6-u60-core30-real8",
+  "reward": 0.3779,
+  "turns": 98,
+  "seconds": 1822.2,
+  "auto": true,
+  "n": 40,
+  "size": [
+   1280,
+   800
+  ],
+  "matched": 6
+ }
+]

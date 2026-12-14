@@ -1,0 +1,288 @@
+{
+  "title": "Where Do RL Environments Come From? Turning Real Data into Tasks, Rewards and Training",
+  "event": "PyTorch Day Japan 2026 (2026-12-10, Tokyo)",
+  "speakers": [
+    "Sergio Paniego Blanco",
+    "Adithya S Kolavi"
+  ],
+  "source": "https://huggingface.co/spaces/FineEnvs/pytorch-day-japan-2026-slides",
+  "theme": "torch / dark & torch / light",
+  "slideCount": 38,
+  "slides": [
+    {
+      "index": 1,
+      "id": "title",
+      "title": "Where Do RL Environments Come From?",
+      "screenshot": "screenshots/01-title.png",
+      "screenshotLight": "screenshots-light/01-title.png"
+    },
+    {
+      "index": 2,
+      "id": "speakers",
+      "title": "Speakers",
+      "screenshot": "screenshots/02-speakers.png",
+      "screenshotLight": "screenshots-light/02-speakers.png"
+    },
+    {
+      "index": 3,
+      "id": "hook",
+      "title": "Post-training happens inside environments",
+      "screenshot": "screenshots/03-hook.png",
+      "screenshotLight": "screenshots-light/03-hook.png"
+    },
+    {
+      "index": 4,
+      "id": "anatomy",
+      "title": "An environment = tasks + a verifier",
+      "screenshot": "screenshots/04-anatomy.png",
+      "screenshotLight": "screenshots-light/04-anatomy.png"
+    },
+    {
+      "index": 5,
+      "id": "roadmap",
+      "title": "Four decisions, then training",
+      "screenshot": "screenshots/05-roadmap.png",
+      "screenshotLight": "screenshots-light/05-roadmap.png"
+    },
+    {
+      "index": 6,
+      "id": "data",
+      "title": "Decision 1: real, checkable data",
+      "screenshot": "screenshots/06-data.png",
+      "screenshotLight": "screenshots-light/06-data.png"
+    },
+    {
+      "index": 7,
+      "id": "tasks",
+      "title": "Decision 2: tasks the model can almost solve",
+      "screenshot": "screenshots/07-tasks.png",
+      "screenshotLight": "screenshots-light/07-tasks.png"
+    },
+    {
+      "index": 8,
+      "id": "rewards",
+      "title": "Decision 3: the reward spectrum",
+      "screenshot": "screenshots/08-rewards.png",
+      "screenshotLight": "screenshots-light/08-rewards.png"
+    },
+    {
+      "index": 9,
+      "id": "hacking",
+      "title": "Decision 3: assume the model will game it",
+      "screenshot": "screenshots/09-hacking.png",
+      "screenshotLight": "screenshots-light/09-hacking.png"
+    },
+    {
+      "index": 10,
+      "id": "package",
+      "title": "Decision 4: the framework, OpenEnv with Harbor inside",
+      "screenshot": "screenshots/10-package.png",
+      "screenshotLight": "screenshots-light/10-package.png"
+    },
+    {
+      "index": 11,
+      "id": "openenv-code",
+      "title": "A coding environment, from Python",
+      "screenshot": "screenshots/11-openenv-code.png",
+      "screenshotLight": "screenshots-light/11-openenv-code.png"
+    },
+    {
+      "index": 12,
+      "id": "grpo",
+      "title": "GRPO in one picture",
+      "screenshot": "screenshots/12-grpo.png",
+      "screenshotLight": "screenshots-light/12-grpo.png"
+    },
+    {
+      "index": 13,
+      "id": "trl-code",
+      "title": "GRPOTrainer with an environment",
+      "screenshot": "screenshots/13-trl-code.png",
+      "screenshotLight": "screenshots-light/13-trl-code.png"
+    },
+    {
+      "index": 14,
+      "id": "proxy",
+      "title": "Agents behind a proxy",
+      "screenshot": "screenshots/14-proxy.png",
+      "screenshotLight": "screenshots-light/14-proxy.png"
+    },
+    {
+      "index": 15,
+      "id": "harness-adapters",
+      "title": "Harness adapters, built this way",
+      "screenshot": "screenshots/15-harness-adapters.png",
+      "screenshotLight": "screenshots-light/15-harness-adapters.png"
+    },
+    {
+      "index": 16,
+      "id": "fineenvs",
+      "title": "FineEnvs: 10 open-source RL environment recipes",
+      "screenshot": "screenshots/16-fineenvs.png",
+      "screenshotLight": "screenshots-light/16-fineenvs.png"
+    },
+    {
+      "index": 17,
+      "id": "examples",
+      "title": "6 of the 10 recipes",
+      "screenshot": "screenshots/17-examples.png",
+      "screenshotLight": "screenshots-light/17-examples.png"
+    },
+    {
+      "index": 18,
+      "id": "env-geo-data",
+      "title": "03 GeoGuesser: data and environment",
+      "screenshot": "screenshots/18-env-geo-data.png",
+      "screenshotLight": "screenshots-light/18-env-geo-data.png"
+    },
+    {
+      "index": 19,
+      "id": "env-geo-train",
+      "title": "03 GeoGuesser: training and evals",
+      "screenshot": "screenshots/19-env-geo-train.png",
+      "screenshotLight": "screenshots-light/19-env-geo-train.png"
+    },
+    {
+      "index": 20,
+      "id": "env-geo-map",
+      "title": "03 GeoGuesser: guesses before and after",
+      "screenshot": "screenshots/20-env-geo-map.png",
+      "screenshotLight": "screenshots-light/20-env-geo-map.png"
+    },
+    {
+      "index": 21,
+      "id": "env-smol-data",
+      "title": "04 SmolDataEnvs: data and environment",
+      "screenshot": "screenshots/21-env-smol-data.png",
+      "screenshotLight": "screenshots-light/21-env-smol-data.png"
+    },
+    {
+      "index": 22,
+      "id": "env-smol-train",
+      "title": "04 SmolDataEnvs: training and evals",
+      "screenshot": "screenshots/22-env-smol-train.png",
+      "screenshotLight": "screenshots-light/22-env-smol-train.png"
+    },
+    {
+      "index": 23,
+      "id": "env-multiharness",
+      "title": "05 Multi-harness RL: OpenEnv in every harness",
+      "screenshot": "screenshots/23-env-multiharness.png",
+      "screenshotLight": "screenshots-light/23-env-multiharness.png"
+    },
+    {
+      "index": 24,
+      "id": "env-multi-data",
+      "title": "06 Multilingual: data and environment",
+      "screenshot": "screenshots/24-env-multi-data.png",
+      "screenshotLight": "screenshots-light/24-env-multi-data.png"
+    },
+    {
+      "index": 25,
+      "id": "env-multi-train",
+      "title": "06 Multilingual: training and evals",
+      "screenshot": "screenshots/25-env-multi-train.png",
+      "screenshotLight": "screenshots-light/25-env-multi-train.png"
+    },
+    {
+      "index": 26,
+      "id": "env-sim-port",
+      "title": "07 Simulation: the port",
+      "screenshot": "screenshots/26-env-sim-port.png",
+      "screenshotLight": "screenshots-light/26-env-sim-port.png"
+    },
+    {
+      "index": 27,
+      "id": "env-sim-episode",
+      "title": "07 Simulation: an episode",
+      "screenshot": "screenshots/27-env-sim-episode.png",
+      "screenshotLight": "screenshots-light/27-env-sim-episode.png"
+    },
+    {
+      "index": 28,
+      "id": "env-sim-train",
+      "title": "07 Simulation: evals",
+      "screenshot": "screenshots/28-env-sim-train.png",
+      "screenshotLight": "screenshots-light/28-env-sim-train.png"
+    },
+    {
+      "index": 29,
+      "id": "env-retro-task",
+      "title": "09 RetroEnv: the task",
+      "screenshot": "screenshots/29-env-retro-task.png",
+      "screenshotLight": "screenshots-light/29-env-retro-task.png"
+    },
+    {
+      "index": 30,
+      "id": "env-retro-route",
+      "title": "09 RetroEnv: an episode",
+      "screenshot": "screenshots/30-env-retro-route.png",
+      "screenshotLight": "screenshots-light/30-env-retro-route.png"
+    },
+    {
+      "index": 31,
+      "id": "env-retro-train",
+      "title": "09 RetroEnv: training",
+      "screenshot": "screenshots/31-env-retro-train.png",
+      "screenshotLight": "screenshots-light/31-env-retro-train.png"
+    },
+    {
+      "index": 32,
+      "id": "env-retro-board",
+      "title": "09 RetroEnv: the board",
+      "screenshot": "screenshots/32-env-retro-board.png",
+      "screenshotLight": "screenshots-light/32-env-retro-board.png"
+    },
+    {
+      "index": 33,
+      "id": "env-design-env",
+      "title": "10 DesignWorld: the environment",
+      "screenshot": "screenshots/33-env-design-env.png",
+      "screenshotLight": "screenshots-light/33-env-design-env.png"
+    },
+    {
+      "index": 34,
+      "id": "env-design-climb",
+      "title": "10 DesignWorld: SFT then RL",
+      "screenshot": "screenshots/34-env-design-climb.png",
+      "screenshotLight": "screenshots-light/34-env-design-climb.png"
+    },
+    {
+      "index": 35,
+      "id": "env-design-transfer",
+      "title": "10 DesignWorld: real apps",
+      "screenshot": "screenshots/35-env-design-transfer.png",
+      "screenshotLight": "screenshots-light/35-env-design-transfer.png"
+    },
+    {
+      "index": 36,
+      "id": "recap",
+      "title": "Recap",
+      "screenshot": "screenshots/36-recap.png",
+      "screenshotLight": "screenshots-light/36-recap.png"
+    },
+    {
+      "index": 37,
+      "id": "takeaways",
+      "title": "The recipe",
+      "screenshot": "screenshots/37-takeaways.png",
+      "screenshotLight": "screenshots-light/37-takeaways.png"
+    },
+    {
+      "index": 38,
+      "id": "end",
+      "title": "Thank you",
+      "screenshot": "screenshots/38-end.png",
+      "screenshotLight": "screenshots-light/38-end.png"
+    }
+  ],
+  "htmlExports": {
+    "dark": "html-export/pytorch-day-japan-2026-slides-dark.html",
+    "light": "html-export/pytorch-day-japan-2026-slides-light.html"
+  },
+  "webApp": "web-app/index.html",
+  "videos": [
+    "web-app/port/port-flyin.mp4",
+    "web-app/port/port-episode.mp4"
+  ]
+}

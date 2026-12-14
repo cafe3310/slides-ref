@@ -1,0 +1,464 @@
+{
+  "video_id": "6eBSHbLKuN0",
+  "title": "Mastering Claude Code in 30 minutes",
+  "channel": "Anthropic",
+  "source_url": "https://www.youtube.com/live/6eBSHbLKuN0",
+  "video_file": "reference-video/raw/6eBSHbLKuN0 - Mastering Claude Code in 30 minutes.mp4",
+  "video_resolution": [
+    1920,
+    1080
+  ],
+  "duration_sec": 1687.0,
+  "total_slides": 28,
+  "total_images": 28,
+  "frames": [
+    {
+      "slide_num": 1,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 7.0,
+      "timestamp_hms": "00:07",
+      "filename": "01_t00m07s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Mastering Claude Code in 30 minutes"
+    },
+    {
+      "slide_num": 2,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 35.0,
+      "timestamp_hms": "00:35",
+      "filename": "02_t00m35s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Follow along: npm install -g @anthropic-ai/claude-code"
+    },
+    {
+      "slide_num": 3,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 93.0,
+      "timestamp_hms": "01:33",
+      "filename": "03_t01m33s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Claude Code is a new kind of AI assistant"
+    },
+    {
+      "slide_num": 4,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 224.0,
+      "timestamp_hms": "03:44",
+      "filename": "04_t03m44s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Optimize your setup"
+    },
+    {
+      "slide_num": 5,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 254.0,
+      "timestamp_hms": "04:14",
+      "filename": "05_t04m14s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Getting your feet wet — Codebase Q&A"
+    },
+    {
+      "slide_num": 6,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 272.0,
+      "timestamp_hms": "04:32",
+      "filename": "06_t04m32s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Use Claude Code to answer questions about your codebase"
+    },
+    {
+      "slide_num": 7,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 378.0,
+      "timestamp_hms": "06:18",
+      "filename": "07_t06m18s.png",
+      "camera_mode": "pip",
+      "crop": [
+        509,
+        83,
+        1329,
+        721
+      ],
+      "slide_title": "Use Claude Code to answer questions about your codebase (Example prompts)"
+    },
+    {
+      "slide_num": 8,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 443.0,
+      "timestamp_hms": "07:23",
+      "filename": "08_t07m23s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Tip #1 & Tip #2"
+    },
+    {
+      "slide_num": 9,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 472.0,
+      "timestamp_hms": "07:52",
+      "filename": "09_t07m52s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "You are no longer a padawan — Editing code"
+    },
+    {
+      "timestamp": 486.0,
+      "timestamp_hms": "08:06",
+      "camera_mode": "direct_hdmi",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "slide_title": "Use tools to get things done",
+      "slide_num": 10,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "10_t08m06s.png"
+    },
+    {
+      "slide_num": 11,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 522.0,
+      "timestamp_hms": "08:42",
+      "filename": "11_t08m42s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Steer Claude to use tools your way"
+    },
+    {
+      "slide_num": 12,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 632.0,
+      "timestamp_hms": "10:32",
+      "filename": "12_t10m32s.png",
+      "camera_mode": "direct_hdmi",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "slide_title": "Plug in your team's tools"
+    },
+    {
+      "slide_num": 13,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 674.0,
+      "timestamp_hms": "11:14",
+      "filename": "13_t11m14s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Common workflows"
+    },
+    {
+      "slide_num": 14,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 722.0,
+      "timestamp_hms": "12:02",
+      "filename": "14_t12m02s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Tip #3 & Tip #4"
+    },
+    {
+      "slide_num": 15,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 736.0,
+      "timestamp_hms": "12:16",
+      "filename": "15_t12m16s.png",
+      "camera_mode": "wide_stage",
+      "crop": [
+        538,
+        128,
+        1146,
+        636
+      ],
+      "slide_title": "Down the rabbit hole — Give Claude context"
+    },
+    {
+      "slide_num": 16,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 748.0,
+      "timestamp_hms": "12:28",
+      "filename": "16_t12m28s.png",
+      "camera_mode": "wide_stage",
+      "crop": [
+        538,
+        128,
+        1146,
+        636
+      ],
+      "slide_title": "More context = better performance"
+    },
+    {
+      "slide_num": 17,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 803.0,
+      "timestamp_hms": "13:23",
+      "filename": "17_t13m23s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Give Claude more context (Auto-add)"
+    },
+    {
+      "slide_num": 18,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 877.0,
+      "timestamp_hms": "14:37",
+      "filename": "18_t14m37s.png",
+      "camera_mode": "direct_hdmi",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "slide_title": "Give Claude more context (Pull in context on demand)"
+    },
+    {
+      "slide_num": 19,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 921.0,
+      "timestamp_hms": "15:21",
+      "filename": "19_t15m21s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Tip #5 & Tip #6"
+    },
+    {
+      "slide_num": 20,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 955.0,
+      "timestamp_hms": "15:55",
+      "filename": "20_t15m55s.png",
+      "camera_mode": "side_stage",
+      "crop": [
+        500,
+        0,
+        1420,
+        1080
+      ],
+      "slide_title": "Share permissions, memory, and MCP servers with your team"
+    },
+    {
+      "slide_num": 21,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 1042.0,
+      "timestamp_hms": "17:22",
+      "filename": "21_t17m22s.png",
+      "camera_mode": "direct_hdmi",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "slide_title": "Share with your team (Matrix)"
+    },
+    {
+      "slide_num": 22,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 1057.0,
+      "timestamp_hms": "17:37",
+      "filename": "22_t17m37s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Memory files terminal demo slide"
+    },
+    {
+      "slide_num": 23,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 1088.0,
+      "timestamp_hms": "18:08",
+      "filename": "23_t18m08s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Tip #7: configure CLAUDE.md, MCP servers, permissions, and slash commands"
+    },
+    {
+      "slide_num": 24,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 1243.0,
+      "timestamp_hms": "20:43",
+      "filename": "24_t20m43s.png",
+      "camera_mode": "direct_hdmi",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "slide_title": "Interlude: Keybindings"
+    },
+    {
+      "timestamp": 1282.0,
+      "timestamp_hms": "21:22",
+      "camera_mode": "wide_stage",
+      "crop": [
+        554,
+        199,
+        827,
+        444
+      ],
+      "slide_title": "Claude Code SDK (Part 1: programmatic / CLI)",
+      "slide_num": 25,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "25_t21m22s.png"
+    },
+    {
+      "slide_num": 26,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 1348.0,
+      "timestamp_hms": "22:28",
+      "filename": "26_t22m28s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Claude Code SDK"
+    },
+    {
+      "slide_num": 27,
+      "step_idx": 0,
+      "step_count": 1,
+      "timestamp": 1369.0,
+      "timestamp_hms": "22:49",
+      "filename": "27_t22m49s.png",
+      "camera_mode": "med_stage",
+      "crop": [
+        392,
+        166,
+        1458,
+        792
+      ],
+      "slide_title": "Interlude: Multi-claude"
+    },
+    {
+      "timestamp": 1653.0,
+      "timestamp_hms": "27:33",
+      "camera_mode": "wide_stage",
+      "crop": [
+        532,
+        136,
+        910,
+        532
+      ],
+      "slide_title": "We hope you enjoyed this session! (QR feedback)",
+      "slide_num": 28,
+      "step_idx": 0,
+      "step_count": 1,
+      "filename": "28_t27m33s.png"
+    }
+  ]
+}
