@@ -2,7 +2,7 @@
 
 个人整理的幻灯片风格参考库，收藏自建 Style Guide、公开技术演讲截图与版式参考，方便制作幻灯片时查阅配色、排版和图表结构。
 
-共收录 19 套，按目录名 `YYYY-MM-DD-stylename` 归档，详细说明见各目录内 `README.md`。维护约定见 [AGENTS.md](./AGENTS.md)。
+共收录 20 套，按目录名 `YYYY-MM-DD-stylename` 归档，详细说明见各目录内 `README.md`。维护约定见 [AGENTS.md](./AGENTS.md)。
 
 ## 自建 Style Guide（3 套）
 
@@ -76,7 +76,7 @@ Hugging Face PyTorch Day Japan 2026 RL 环境构建演讲（深/浅双版 76 张
 
 ![2026-12-13-pytorch-day-japan-rl-envs](./previews/2026-12-13-pytorch-day-japan-rl-envs.jpg)
 
-## 演讲视频自动切分（8 套）
+## 演讲视频自动切分（9 套）
 
 ### [2026-12-12-anthropic-claude-code-best-practices](./2026-12-12-anthropic-claude-code-best-practices/README.md)
 
@@ -125,6 +125,12 @@ Hugging Face PyTorch Day Japan 2026 RL 环境构建演讲（深/浅双版 76 张
 *All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI*（39 页 / 52 张）。来源：https://youtu.be/O_zcc6Xl12g
 
 ![2026-12-14-aie-all-code-is-slop](./previews/2026-12-14-aie-all-code-is-slop.jpg)
+
+### [2026-12-17-anthropic-hill-climbing-claude-code](./2026-12-17-anthropic-hill-climbing-claude-code/README.md)
+
+*Hill climbing with Claude Code — Delba de Oliveira, Claude*（29 页 / 48 张）。来源：https://youtu.be/rjI-Xieb9v8
+
+![2026-12-17-anthropic-hill-climbing-claude-code](./previews/2026-12-17-anthropic-hill-climbing-claude-code.jpg)
 
 ## 版权与下架说明
 
